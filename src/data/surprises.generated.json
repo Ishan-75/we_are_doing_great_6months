@@ -1,0 +1,19 @@
+{
+  "surprises": [],
+  "songs": [
+    {
+      "id": "lover",
+      "title": "Lover",
+      "artist": "Taylor Swift",
+      "spotifyType": "track",
+      "spotifyTrackId": "1dGr1c8CrMLDpV6mPbImSI"
+    },
+    {
+      "id": "mazhai-kuruvi",
+      "title": "Mazhai Kuruvi",
+      "artist": "A.R. Rahman",
+      "spotifyType": "track",
+      "spotifyTrackId": "76UZxtnQZvglMQQbGFYmWx"
+    }
+  ]
+}

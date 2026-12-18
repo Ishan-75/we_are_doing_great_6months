@@ -1,0 +1,1472 @@
+{
+  "site": {
+    "anniversaryDate": null,
+    "hero": {
+      "label": "A PRIVATE COLLECTION",
+      "headline": "Our memories",
+      "emphasis": "together",
+      "support": "A private world of our memories."
+    },
+    "journey": {
+      "intro": "Quiet walks, shared coffees, sudden rain, and the small moments that stayed with me.",
+      "note": ""
+    },
+    "epilogue": {
+      "headline": "Thank you for being a part of this story",
+      "note": "For every conversation, every unexpected meeting, every laugh, and all the ordinary days that turned into my favorite memories of 2026 — thank you.\n",
+      "closingLine": "Our story continues."
+    },
+    "nav": {
+      "memories": "Memories",
+      "journey": "Our Journey",
+      "epilogue": "Epilogue"
+    },
+    "backgroundMusic": {
+      "enabled": true,
+      "src": "/audio/lover.mp3",
+      "title": "Lover",
+      "artist": "Taylor Swift",
+      "spotifyTrackId": "1dGr1c8CrMLDpV6mPbImSI",
+      "volume": 0.45
+    },
+    "body": ""
+  },
+  "months": [
+    {
+      "month": "2026-01",
+      "published": true,
+      "title": "January 2026",
+      "intro": "",
+      "cover": "2026-01/24th-of-january",
+      "body": ""
+    },
+    {
+      "month": "2026-02",
+      "published": true,
+      "title": "February 2026",
+      "intro": "",
+      "cover": "2026-02/14th-february",
+      "body": ""
+    },
+    {
+      "month": "2026-03",
+      "published": true,
+      "title": "March 2026",
+      "intro": "",
+      "cover": "2026-03/16th-march",
+      "body": ""
+    },
+    {
+      "month": "2026-04",
+      "published": true,
+      "title": "April 2026",
+      "intro": "",
+      "cover": "2026-04/12th-april",
+      "body": ""
+    },
+    {
+      "month": "2026-05",
+      "published": true,
+      "title": "May 2026",
+      "intro": "",
+      "cover": "2026-05/16th-may",
+      "body": ""
+    },
+    {
+      "month": "2026-06",
+      "published": true,
+      "title": "June 2026",
+      "intro": "",
+      "cover": "2026-06/21th-june",
+      "body": ""
+    },
+    {
+      "month": "2026-07",
+      "published": true,
+      "title": "July 2026",
+      "intro": "",
+      "cover": "2026-07/24th-july",
+      "body": ""
+    },
+    {
+      "month": "2026-08",
+      "published": true,
+      "title": "August 2026",
+      "intro": "",
+      "cover": "2026-08/14th-august",
+      "body": ""
+    },
+    {
+      "month": "2026-09",
+      "published": true,
+      "title": "September 2026",
+      "intro": "",
+      "cover": "2026-09/10th-september",
+      "body": ""
+    },
+    {
+      "month": "2026-10",
+      "published": true,
+      "title": "October 2026",
+      "intro": "",
+      "cover": "2026-10/10th-october",
+      "body": ""
+    },
+    {
+      "month": "2026-11",
+      "published": true,
+      "title": "November 2026",
+      "intro": "",
+      "cover": "2026-11/12th-november",
+      "body": ""
+    },
+    {
+      "month": "2026-12",
+      "published": true,
+      "title": "December 2026",
+      "intro": "",
+      "cover": "2026-12/2nd-december",
+      "body": ""
+    }
+  ],
+  "memories": [
+    {
+      "id": "24th-of-january",
+      "published": true,
+      "date": "2026-01-24",
+      "order": 1,
+      "title": "Rain & First Biryani",
+      "caption": "A rainy Saturday shelter, a walk through Solai Nagar, and chicken biryani together.",
+      "photos": [
+        {
+          "id": "2026-01/24th-of-january",
+          "alt": "Photograph from our rainy Saturday walk on 24 January 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "31st-january",
+      "published": true,
+      "date": "2026-01-31",
+      "order": 2,
+      "title": "Nannari Sarbath Afternoon",
+      "caption": "Celebrating a cleared exam over cool Nannari Sarbath and a bright afternoon selfie.",
+      "photos": [
+        {
+          "id": "2026-01/31st-january",
+          "alt": "Selfie from our Nannari Sarbath meet on 31 January 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "4th-february",
+      "published": true,
+      "date": "2026-02-04",
+      "order": 1,
+      "title": "EasyBuy & In-Love Café",
+      "caption": "A birthday exchange, a relaxed-fit brown polo, and two warm coffees next door.",
+      "photos": [
+        {
+          "id": "2026-02/4th-february",
+          "alt": "Photograph from our shopping and coffee outing on 4 February 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "7th-february",
+      "published": true,
+      "date": "2026-02-07",
+      "order": 2,
+      "title": "Bougainvillea Street",
+      "caption": "A quiet Saturday afternoon ride and photos along a pink bougainvillea lane in White Town.",
+      "photos": [
+        {
+          "id": "2026-02/7th-february",
+          "alt": "Photograph taken along the bougainvillea road in White Town on 7 February 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "14th-february",
+      "published": true,
+      "date": "2026-02-14",
+      "order": 3,
+      "title": "Valentine’s at Cothas",
+      "caption": "Coffee, a mirror selfie at Cothas Café, a 5 Star, and a KitKat.",
+      "photos": [
+        {
+          "id": "2026-02/14th-february",
+          "alt": "Valentine’s Day photograph from Cothas Café on 14 February 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "img20260214123017",
+      "published": true,
+      "date": "2026-02-14",
+      "order": 4,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-02/img20260214123017",
+          "alt": "Photograph taken on 2026-02-14",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "21st-february",
+      "published": true,
+      "date": "2026-02-21",
+      "order": 5,
+      "title": "Mission Street & Miniso",
+      "caption": "Our first bus ride together, gift hunting through town, and Fresh Cup drinks.",
+      "photos": [
+        {
+          "id": "2026-02/21st-february",
+          "alt": "Photograph from our shopping walk on 21 February 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "1st-march",
+      "published": true,
+      "date": "2026-03-01",
+      "order": 1,
+      "title": "Maasi Magam",
+      "caption": "Through the festival crowd, watermelon juice after, and the quiet feeling of home.",
+      "photos": [],
+      "body": ""
+    },
+    {
+      "id": "2nd-march",
+      "published": true,
+      "date": "2026-03-02",
+      "order": 2,
+      "title": "Matching in Black",
+      "caption": "Two coffees at In-Love Café on a day that turned tears into laughter.",
+      "photos": [
+        {
+          "id": "2026-03/2nd-march",
+          "alt": "Photograph from 2 March 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "16th-march",
+      "published": true,
+      "date": "2026-03-16",
+      "order": 3,
+      "title": "Turning Point",
+      "caption": "Watermelon juice at Veera Juice Shop, bougainvillea flowers, and an honest conversation.",
+      "photos": [
+        {
+          "id": "2026-03/16th-march",
+          "alt": "Photograph from 16 March 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "18th-march",
+      "published": true,
+      "date": "2026-03-18",
+      "order": 4,
+      "title": "Pink & White Flowers",
+      "caption": "Seaside bougainvillea before an exam, with Mazhai Kuruvi playing along the road.",
+      "photos": [
+        {
+          "id": "2026-03/18th-march",
+          "alt": "Photograph from 18 March 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "song": "mazhai-kuruvi",
+      "body": ""
+    },
+    {
+      "id": "25th-march",
+      "published": true,
+      "date": "2026-03-25",
+      "order": 5,
+      "title": "A Yellow Flower",
+      "caption": "Coffee before Rejouir and the very first flower you gave me, kept safe behind my phone.",
+      "photos": [
+        {
+          "id": "2026-03/25th-march",
+          "alt": "Photograph from 25 March 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "26th-march",
+      "published": true,
+      "date": "2026-03-26",
+      "order": 6,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-03/26th-march",
+          "alt": "Photograph taken on 2026-03-26",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "27th-march-morning",
+      "published": true,
+      "date": "2026-03-27",
+      "order": 7,
+      "title": "Rejouir at PTU",
+      "caption": "Campus steps, Teatopia Maggi, and a long ride home that felt far too short.",
+      "photos": [
+        {
+          "id": "2026-03/27th-march-morning",
+          "alt": "Photograph from the final day of Rejouir on 27 March 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "27th-march-evening",
+      "published": true,
+      "date": "2026-03-27",
+      "order": 8,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-03/27th-march-evening",
+          "alt": "Photograph taken on 2026-03-27",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "4th-april",
+      "published": true,
+      "date": "2026-04-04",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-04/4th-april",
+          "alt": "Photograph taken on 2026-04-04",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "12th-april",
+      "published": true,
+      "date": "2026-04-12",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-04/12th-april",
+          "alt": "Photograph taken on 2026-04-12",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "13th-april",
+      "published": true,
+      "date": "2026-04-13",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-04/13th-april",
+          "alt": "Photograph taken on 2026-04-13",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "16th-may",
+      "published": true,
+      "date": "2026-05-16",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-05/16th-may",
+          "alt": "Photograph taken on 2026-05-16",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "18th-may",
+      "published": true,
+      "date": "2026-05-18",
+      "order": 2,
+      "title": "First Time by the Waves",
+      "caption": "Sitting on a rocky bench by the sea, listening to the waves and talking about outfits.",
+      "photos": [
+        {
+          "id": "2026-05/18th-may",
+          "alt": "Photograph from our first beach evening together on 18 May 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "19th-may",
+      "published": true,
+      "date": "2026-05-19",
+      "order": 3,
+      "title": "Tuesday Temple & Coffee",
+      "caption": "Warm lights inside the Sivan temple, vibhuti, and coffee at Cothas Café.",
+      "photos": [
+        {
+          "id": "2026-05/19th-may",
+          "alt": "Photograph from our Tuesday temple visit and coffee on 19 May 2026",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "22nd-may",
+      "published": true,
+      "date": "2026-05-22",
+      "order": 4,
+      "title": "Curd Rice & Lemon Juice",
+      "caption": "A scorching summer afternoon, lunch with family, power cuts, and shared tea.",
+      "photos": [],
+      "body": ""
+    },
+    {
+      "id": "25th-may",
+      "published": true,
+      "date": "2026-05-25",
+      "order": 5,
+      "title": "Tea, Laughter & Stillness",
+      "caption": "No electricity, homemade tea, playful moments, and a quiet goodbye at dusk.",
+      "photos": [],
+      "body": ""
+    },
+    {
+      "id": "26th-may",
+      "published": true,
+      "date": "2026-05-26",
+      "order": 6,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-05/26th-may",
+          "alt": "Photograph taken on 2026-05-26",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "img-20260527-wa0018",
+      "published": true,
+      "date": "2026-05-27",
+      "order": 7,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-05/img-20260527-wa0018",
+          "alt": "Photograph taken on 2026-05-27",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "30th-may",
+      "published": true,
+      "date": "2026-05-30",
+      "order": 8,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-05/30th-may",
+          "alt": "Photograph taken on 2026-05-30",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "12th-june",
+      "published": true,
+      "date": "2026-06-12",
+      "order": 1,
+      "title": "Rose Milk & Suspense",
+      "caption": "Post-exam plain rose milk on ECR, holding a single finger, and a secret left for later.",
+      "photos": [],
+      "body": ""
+    },
+    {
+      "id": "img-20260615-wa0017",
+      "published": true,
+      "date": "2026-06-15",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-06/img-20260615-wa0017",
+          "alt": "Photograph taken on 2026-06-15",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "21th-june",
+      "published": true,
+      "date": "2026-06-21",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-06/21th-june",
+          "alt": "Photograph taken on 2026-06-21",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "30th-june",
+      "published": true,
+      "date": "2026-06-30",
+      "order": 4,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-06/30th-june",
+          "alt": "Photograph taken on 2026-06-30",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "24th-july",
+      "published": true,
+      "date": "2026-07-24",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-07/24th-july",
+          "alt": "Photograph taken on 2026-07-24",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "8th-august",
+      "published": true,
+      "date": "2026-08-08",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/8th-august",
+          "alt": "Photograph taken on 2026-08-08",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "14th-august",
+      "published": true,
+      "date": "2026-08-14",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/14th-august",
+          "alt": "Photograph taken on 2026-08-14",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "15th-august",
+      "published": true,
+      "date": "2026-08-15",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/15th-august",
+          "alt": "Photograph taken on 2026-08-15",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": true,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "16th-august",
+      "published": true,
+      "date": "2026-08-16",
+      "order": 4,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/16th-august",
+          "alt": "Photograph taken on 2026-08-16",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "21st-august",
+      "published": true,
+      "date": "2026-08-21",
+      "order": 5,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/21st-august",
+          "alt": "Photograph taken on 2026-08-21",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "25th-august",
+      "published": true,
+      "date": "2026-08-25",
+      "order": 6,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/25th-august",
+          "alt": "Photograph taken on 2026-08-25",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "27th-august",
+      "published": true,
+      "date": "2026-08-27",
+      "order": 7,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/27th-august",
+          "alt": "Photograph taken on 2026-08-27",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "29th-august",
+      "published": true,
+      "date": "2026-08-29",
+      "order": 8,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/29th-august",
+          "alt": "Photograph taken on 2026-08-29",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "31st-august",
+      "published": true,
+      "date": "2026-08-31",
+      "order": 9,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-08/31st-august",
+          "alt": "Photograph taken on 2026-08-31",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "2nd-september",
+      "published": true,
+      "date": "2026-09-02",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-09/2nd-september",
+          "alt": "Photograph taken on 2026-09-02",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "5th-september",
+      "published": true,
+      "date": "2026-09-05",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-09/5th-september",
+          "alt": "Photograph taken on 2026-09-05",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "8th-september",
+      "published": true,
+      "date": "2026-09-08",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-09/8th-september",
+          "alt": "Photograph taken on 2026-09-08",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "10th-september",
+      "published": true,
+      "date": "2026-09-10",
+      "order": 4,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-09/10th-september",
+          "alt": "Photograph taken on 2026-09-10",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "img-20260911-wa0016",
+      "published": true,
+      "date": "2026-09-11",
+      "order": 5,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-09/img-20260911-wa0016",
+          "alt": "Photograph taken on 2026-09-11",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "14th-september",
+      "published": true,
+      "date": "2026-09-14",
+      "order": 6,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-09/14th-september",
+          "alt": "Photograph taken on 2026-09-14",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "3rd-october",
+      "published": true,
+      "date": "2026-10-03",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/3rd-october",
+          "alt": "Photograph taken on 2026-10-03",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "8th-october",
+      "published": true,
+      "date": "2026-10-08",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/8th-october",
+          "alt": "Photograph taken on 2026-10-08",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "10th-october",
+      "published": true,
+      "date": "2026-10-10",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/10th-october",
+          "alt": "Photograph taken on 2026-10-10",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "13th-october",
+      "published": true,
+      "date": "2026-10-13",
+      "order": 4,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/13th-october",
+          "alt": "Photograph taken on 2026-10-13",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "16th-october",
+      "published": true,
+      "date": "2026-10-16",
+      "order": 5,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/16th-october",
+          "alt": "Photograph taken on 2026-10-16",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "27th-october",
+      "published": true,
+      "date": "2026-10-27",
+      "order": 6,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/27th-october",
+          "alt": "Photograph taken on 2026-10-27",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "img-20261028-wa0052",
+      "published": true,
+      "date": "2026-10-28",
+      "order": 7,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/img-20261028-wa0052",
+          "alt": "Photograph taken on 2026-10-28",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "31st-october",
+      "published": true,
+      "date": "2026-10-31",
+      "order": 8,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-10/31st-october",
+          "alt": "Photograph taken on 2026-10-31",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "6th-november",
+      "published": true,
+      "date": "2026-11-06",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/6th-november",
+          "alt": "Photograph taken on 2026-11-06",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "12th-november",
+      "published": true,
+      "date": "2026-11-12",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/12th-november",
+          "alt": "Photograph taken on 2026-11-12",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "16th-november-2",
+      "published": true,
+      "date": "2026-11-16",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/16th-november-2",
+          "alt": "Photograph taken on 2026-11-16",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "16th-november",
+      "published": true,
+      "date": "2026-11-16",
+      "order": 4,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/16th-november",
+          "alt": "Photograph taken on 2026-11-16",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "19th-november",
+      "published": true,
+      "date": "2026-11-19",
+      "order": 5,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/19th-november",
+          "alt": "Photograph taken on 2026-11-19",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "23rd-november",
+      "published": true,
+      "date": "2026-11-23",
+      "order": 6,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/23rd-november",
+          "alt": "Photograph taken on 2026-11-23",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "27th-november",
+      "published": true,
+      "date": "2026-11-27",
+      "order": 7,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/27th-november",
+          "alt": "Photograph taken on 2026-11-27",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "30th-november",
+      "published": true,
+      "date": "2026-11-30",
+      "order": 8,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-11/30th-november",
+          "alt": "Photograph taken on 2026-11-30",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "2nd-december",
+      "published": true,
+      "date": "2026-12-02",
+      "order": 1,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-12/2nd-december",
+          "alt": "Photograph taken on 2026-12-02",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "whatsapp-image-2026-12-04-at-9-03-20-pm-2",
+      "published": true,
+      "date": "2026-12-04",
+      "order": 2,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-12/whatsapp-image-2026-12-04-at-9-03-20-pm-2",
+          "alt": "Photograph taken on 2026-12-04",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    },
+    {
+      "id": "whatsapp-image-2026-12-04-at-9-03-27-pm-1",
+      "published": true,
+      "date": "2026-12-04",
+      "order": 3,
+      "title": "",
+      "caption": "",
+      "photos": [
+        {
+          "id": "2026-12/whatsapp-image-2026-12-04-at-9-03-27-pm-1",
+          "alt": "Photograph taken on 2026-12-04",
+          "focus": {
+            "x": 50,
+            "y": 40
+          },
+          "lens": false,
+          "layoutHint": "auto"
+        }
+      ],
+      "body": ""
+    }
+  ],
+  "songs": [
+    {
+      "id": "lover",
+      "title": "Lover",
+      "artist": "Taylor Swift",
+      "spotifyType": "track",
+      "spotifyTrackId": "1dGr1c8CrMLDpV6mPbImSI"
+    },
+    {
+      "id": "mazhai-kuruvi",
+      "title": "Mazhai Kuruvi",
+      "artist": "A.R. Rahman",
+      "spotifyType": "track",
+      "spotifyTrackId": "76UZxtnQZvglMQQbGFYmWx"
+    }
+  ]
+}

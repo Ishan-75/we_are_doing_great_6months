@@ -1,0 +1,161 @@
+backend:
+  name: github
+  repo: owner/us-2026
+  branch: main
+local_backend: true
+publish_mode: simple
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: site
+    label: Site Settings
+    files:
+      - name: general
+        label: Global Copy & Settings
+        file: content/site.md
+        fields:
+          - { name: anniversaryDate, label: "Anniversary Date (leave empty until confirmed)", widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD", required: false }
+          - name: hero
+            label: Hero
+            widget: object
+            fields:
+              - { name: label, label: Eyebrow Label, widget: string, required: false }
+              - { name: headline, label: Headline, widget: string, required: false }
+              - { name: emphasis, label: Gold Italic Emphasis, widget: string, required: false }
+              - { name: support, label: Support Line, widget: string, required: false }
+          - name: journey
+            label: Our Journey
+            widget: object
+            fields:
+              - { name: intro, label: Intro Paragraph, widget: text, required: false }
+              - { name: note, label: Prelude Caption Note, widget: text, required: false }
+          - name: epilogue
+            label: Epilogue
+            widget: object
+            fields:
+              - { name: headline, label: Headline, widget: string, required: false }
+              - { name: note, label: Anniversary Note (Markdown), widget: markdown, required: false }
+              - { name: closingLine, label: Closing Line, widget: string, required: false }
+          - name: nav
+            label: Navigation Labels
+            widget: object
+            fields:
+              - { name: memories, label: Memories, widget: string, default: "Memories" }
+              - { name: journey, label: Our Journey, widget: string, default: "Our Journey" }
+              - { name: epilogue, label: Epilogue, widget: string, default: "Epilogue" }
+          - name: backgroundMusic
+            label: Background Score (Local Audio + Spotify Fallback)
+            widget: object
+            required: false
+            fields:
+              - { name: enabled, label: Enabled, widget: boolean, default: true }
+              - { name: src, label: "Local Audio Path (e.g. /audio/lover.mp3)", widget: string, default: "/audio/lover.mp3" }
+              - { name: title, label: Track Title, widget: string, default: "Lover" }
+              - { name: artist, label: Artist, widget: string, default: "Taylor Swift" }
+              - { name: spotifyTrackId, label: "Spotify Track ID (fallback)", widget: string, required: false }
+              - { name: volume, label: "Volume (0 to 1)", widget: number, value_type: float, min: 0, max: 1, step: 0.05, default: 0.45 }
+
+  - name: months
+    label: Chapters (Months)
+    folder: content/months
+    extension: md
+    create: true
+    slug: "{{fields.month}}"
+    identifier_field: month
+    fields:
+      - { name: month, label: "Month Key (YYYY-MM)", widget: string }
+      - { name: published, label: Published, widget: boolean, default: true }
+      - { name: title, label: Display Title, widget: string, required: false }
+      - { name: intro, label: Month Intro (your own words), widget: text, required: false }
+      - { name: cover, label: "Cover Photo ID (from Sharp manifest)", widget: string }
+
+  - name: memories
+    label: Memories
+    folder: content/memories
+    extension: md
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: ["date", "order"]
+    fields:
+      - { name: id, label: "ID (permanent slug)", widget: string }
+      - { name: published, label: Published, widget: boolean, default: true }
+      - { name: date, label: Date, widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
+      - { name: order, label: Order in Month, widget: number, value_type: int, default: 1 }
+      - { name: title, label: Title, widget: string, required: false }
+      - { name: caption, label: Caption, widget: string, required: false }
+      - name: photos
+        label: Photos
+        widget: list
+        fields:
+          - { name: id, label: "Photo ID (from Sharp pipeline)", widget: string }
+          - { name: alt, label: "Alt text (required)", widget: string }
+          - name: focus
+            label: Focal Point (%)
+            widget: object
+            required: false
+            fields:
+              - { name: x, label: X (0-100), widget: number, value_type: int, default: 50 }
+              - { name: y, label: Y (0-100), widget: number, value_type: int, default: 40 }
+          - { name: lens, label: Magnifier Lens, widget: boolean, default: false }
+          - { name: layoutHint, label: Layout Hint, widget: select, options: [auto, full, offset, pair, wide], default: auto }
+      - { name: song, label: Paired Song, widget: relation, collection: songs, search_fields: [title, artist], value_field: id, display_fields: [title], required: false }
+      - name: surprise
+        label: Hidden QR Attachment (optional)
+        widget: object
+        required: false
+        fields:
+          - { name: slug, label: Surprise Slug, widget: string, required: false }
+          - { name: placement, label: Placement, widget: select, options: [plate, lens, baked], default: plate, required: false }
+          - { name: corner, label: Corner, widget: select, options: [bottom-right, bottom-left, top-right, top-left], default: bottom-right, required: false }
+      - { name: body, label: "Story (Markdown, original wording)", widget: markdown, required: false }
+
+  - name: songs
+    label: Songs (Spotify)
+    folder: content/songs
+    extension: md
+    create: true
+    slug: "{{fields.id}}"
+    identifier_field: id
+    fields:
+      - { name: id, label: "Song ID (unique slug, e.g. mazhai-kuruvi)", widget: string }
+      - { name: title, label: Song Title, widget: string }
+      - { name: artist, label: Artist, widget: string }
+      - { name: spotifyCode, label: "Spotify Link, Track ID, URI, or Embed <iframe> Code", widget: text, hint: "Paste a Spotify track/album/playlist share URL, raw ID, or full iframe embed code from Spotify. Parsed automatically at build time.", required: false }
+      - { name: spotifyTrackId, label: "Spotify Track ID (optional fallback)", widget: string, required: false }
+
+  - name: surprises
+    label: Hidden Surprises
+    folder: content/surprises
+    extension: md
+    create: true
+    slug: "{{fields.slug}}"
+    identifier_field: slug
+    fields:
+      - { name: slug, label: "Unguessable Slug (e.g. word-7k3q9x)", widget: string }
+      - { name: published, label: Published, widget: boolean, default: true }
+      - { name: heading, label: Heading, widget: string, required: false }
+      - name: photo
+        label: Unseen Photo
+        widget: object
+        required: false
+        fields:
+          - { name: id, label: Photo ID, widget: string, required: false }
+          - { name: alt, label: Alt text, widget: string, required: false }
+          - { name: presentation, label: Presentation, widget: select, options: [plain, halftone, holo], default: plain, required: false }
+      - name: audio
+        label: Voice Note (owned recording)
+        widget: object
+        required: false
+        fields:
+          - { name: src, label: Audio URL (e.g. /audio/note.m4a), widget: string, required: false }
+          - { name: durationSec, label: Duration (seconds), widget: number, value_type: int, required: false }
+          - { name: transcript, label: Optional Transcript, widget: text, required: false }
+      - { name: song, label: Song, widget: relation, collection: songs, search_fields: [title, artist], value_field: id, display_fields: [title], required: false }
+      - name: letter
+        label: Letter Reveal
+        widget: object
+        required: false
+        fields:
+          - { name: reveal, label: Reveal Mode, widget: select, options: [crumple, hold, open], default: crumple }
+      - { name: body, label: Letter Body (Markdown), widget: markdown, required: false }
