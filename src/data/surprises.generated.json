@@ -14,6 +14,20 @@
       "artist": "A.R. Rahman",
       "spotifyType": "track",
       "spotifyTrackId": "76UZxtnQZvglMQQbGFYmWx"
+    },
+    {
+      "id": "malliga-mothu",
+      "title": "Malliga Mothu",
+      "artist": "Arunmozhi",
+      "spotifyType": "track",
+      "spotifyTrackId": "61XOLXeexxMfXmBIMv9gYe"
+    },
+    {
+      "id": "pesa-koodathu",
+      "title": "Pesa Koodathu",
+      "artist": "Illayaraja",
+      "spotifyType": "track",
+      "spotifyTrackId": "0ejqHzAtWFY4QPLFAygPDn"
     }
   ]
 }

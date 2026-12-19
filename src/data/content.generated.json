@@ -27,7 +27,7 @@
       "title": "Lover",
       "artist": "Taylor Swift",
       "spotifyTrackId": "1dGr1c8CrMLDpV6mPbImSI",
-      "volume": 500
+      "volume": 0.45
     },
     "body": ""
   },
@@ -36,7 +36,7 @@
       "month": "2026-01",
       "published": true,
       "title": "January 2026",
-      "intro": "A Quite month. Quitely getting closer!!",
+      "intro": "",
       "cover": "2026-01/24th-of-january",
       "body": ""
     },
@@ -44,7 +44,7 @@
       "month": "2026-02",
       "published": true,
       "title": "February 2026",
-      "intro": "A Romantic month. Romance begins ",
+      "intro": "",
       "cover": "2026-02/14th-february",
       "body": ""
     },
@@ -52,7 +52,7 @@
       "month": "2026-03",
       "published": true,
       "title": "March 2026",
-      "intro": "End of academic month. For us it's just a beggining",
+      "intro": "",
       "cover": "2026-03/16th-march",
       "body": ""
     },
@@ -60,7 +60,7 @@
       "month": "2026-04",
       "published": true,
       "title": "April 2026",
-      "intro": "Another month For you!!",
+      "intro": "",
       "cover": "2026-04/12th-april",
       "body": ""
     },
@@ -68,7 +68,7 @@
       "month": "2026-05",
       "published": true,
       "title": "May 2026",
-      "intro": "The Summer I felt so hard!!",
+      "intro": "",
       "cover": "2026-05/16th-may",
       "body": ""
     },
@@ -76,7 +76,7 @@
       "month": "2026-06",
       "published": true,
       "title": "June 2026",
-      "intro": "It's Our Month!!",
+      "intro": "",
       "cover": "2026-06/21th-june",
       "body": ""
     },
@@ -84,7 +84,7 @@
       "month": "2026-07",
       "published": true,
       "title": "July 2026",
-      "intro": "Let begin a new journey together",
+      "intro": "",
       "cover": "2026-07/24th-july",
       "body": ""
     },
@@ -92,7 +92,7 @@
       "month": "2026-08",
       "published": true,
       "title": "August 2026",
-      "intro": "Felt the lips!!",
+      "intro": "",
       "cover": "2026-08/14th-august",
       "body": ""
     },
@@ -100,7 +100,7 @@
       "month": "2026-09",
       "published": true,
       "title": "September 2026",
-      "intro": "Felt the warmth of you!!",
+      "intro": "",
       "cover": "2026-09/10th-september",
       "body": ""
     },
@@ -108,7 +108,7 @@
       "month": "2026-10",
       "published": true,
       "title": "October 2026",
-      "intro": "A most Joyous month for us!!",
+      "intro": "",
       "cover": "2026-10/10th-october",
       "body": ""
     },
@@ -116,7 +116,7 @@
       "month": "2026-11",
       "published": true,
       "title": "November 2026",
-      "intro": "Ahhh!! Personally I hate this. Cause we just had no time",
+      "intro": "",
       "cover": "2026-11/12th-november",
       "body": ""
     },
@@ -124,7 +124,7 @@
       "month": "2026-12",
       "published": true,
       "title": "December 2026",
-      "intro": "A last month. Not a lst chapter for us!!",
+      "intro": "",
       "cover": "2026-12/2nd-december",
       "body": ""
     }
@@ -164,7 +164,7 @@
           "alt": "Selfie from our Nannari Sarbath meet on 31 January 2026",
           "focus": {
             "x": 50,
-            "y": 40
+            "y": 0
           },
           "lens": false,
           "layoutHint": "auto"
@@ -377,8 +377,8 @@
       "published": true,
       "date": "2026-03-26",
       "order": 6,
-      "title": "First Time",
-      "caption": "That's my first time visit to dailyneeds for her!",
+      "title": "My first visit",
+      "caption": "That my first visit to dailyneeds though i had obstacles but I did it, We did it. I may cannot travel from villupuram to pondy by cycle but I can try",
       "photos": [
         {
           "id": "2026-03/26th-march",
@@ -419,8 +419,8 @@
       "published": true,
       "date": "2026-03-27",
       "order": 8,
-      "title": "",
-      "caption": "",
+      "title": "A lovely evening ever had in my college.",
+      "caption": "Never loved that place before but after you I loved it the most!!",
       "photos": [
         {
           "id": "2026-03/27th-march-evening",
@@ -440,8 +440,8 @@
       "published": true,
       "date": "2026-04-04",
       "order": 1,
-      "title": "A Quite Class",
-      "caption": "That you had a fever.",
+      "title": "An another day in Coding class",
+      "caption": "She had a stomach pain.",
       "photos": [
         {
           "id": "2026-04/4th-april",
@@ -461,8 +461,8 @@
       "published": true,
       "date": "2026-04-12",
       "order": 2,
-      "title": "A regular meet in Max",
-      "caption": "I love this regular meet as it makes my day lighter.",
+      "title": "A meet in Max.",
+      "caption": "We meet daily in Max back then. She made my day completed. I really cherished the meet we have daily  .",
       "photos": [
         {
           "id": "2026-04/12th-april",
@@ -482,8 +482,8 @@
       "published": true,
       "date": "2026-04-13",
       "order": 3,
-      "title": "I had a fever",
-      "caption": "Fever of missing suganthi.💃🏻",
+      "title": "A feverish day.",
+      "caption": "That was day I saw that she cared me the most.",
       "photos": [
         {
           "id": "2026-04/13th-april",
@@ -503,15 +503,15 @@
       "published": true,
       "date": "2026-05-16",
       "order": 1,
-      "title": "Karupu",
-      "caption": "That day you watched karupu movie with your sisters.",
+      "title": "Karuppu movie",
+      "caption": "That was a day when she and her sisters went to karuppu movie and she gave me brownie.",
       "photos": [
         {
           "id": "2026-05/16th-may",
           "alt": "Photograph taken on 2026-05-16",
           "focus": {
             "x": 50,
-            "y": 40
+            "y": 0
           },
           "lens": false,
           "layoutHint": "auto"
@@ -587,7 +587,7 @@
       "date": "2026-05-26",
       "order": 6,
       "title": "The effortful day",
-      "caption": "You and I make whole effort to make this happen.",
+      "caption": "We both put our efforts to meet each other and I witnessed her innocent smile and laughter.",
       "photos": [
         {
           "id": "2026-05/26th-may",
@@ -607,8 +607,8 @@
       "published": true,
       "date": "2026-05-27",
       "order": 7,
-      "title": "A temple date.",
-      "caption": "",
+      "title": "An Another temple meet",
+      "caption": "We went to temple together.",
       "photos": [
         {
           "id": "2026-05/img-20260527-wa0018",
@@ -629,7 +629,7 @@
       "date": "2026-05-30",
       "order": 8,
       "title": "My wallet",
-      "caption": "That day you bought me a wallet.🥺 It's not only a wallet but my special.",
+      "caption": "My wallet was given by suganthi. Not only a wallet but also a memory of love.",
       "photos": [
         {
           "id": "2026-05/30th-may",
@@ -659,8 +659,8 @@
       "published": true,
       "date": "2026-06-15",
       "order": 2,
-      "title": "",
-      "caption": "",
+      "title": "After our first speechless night",
+      "caption": "We had an arguement last night and we barely talked but when i saw her in that dress. I got flat and I wear an outfit to impress her.",
       "photos": [
         {
           "id": "2026-06/img-20260615-wa0017",
@@ -676,12 +676,22 @@
       "body": ""
     },
     {
+      "id": "20th-june",
+      "published": true,
+      "date": "2026-06-20",
+      "order": 1,
+      "title": "A biggest experience in my life.",
+      "caption": "I can say to anyone that day is my biggest experience. Yeah she proposed to me. I proposed to her.!!🌷",
+      "photos": [],
+      "body": ""
+    },
+    {
       "id": "21th-june",
       "published": true,
       "date": "2026-06-21",
       "order": 3,
-      "title": "",
-      "caption": "",
+      "title": "A date officially",
+      "caption": "A first date after our confession. We was so happy and cute together in Fresh cup.",
       "photos": [
         {
           "id": "2026-06/21th-june",
@@ -701,8 +711,8 @@
       "published": true,
       "date": "2026-06-30",
       "order": 4,
-      "title": "",
-      "caption": "",
+      "title": "A temple date but different",
+      "caption": "This is a temple date but this time we entered as a couple so romantic together.",
       "photos": [
         {
           "id": "2026-06/30th-june",
@@ -722,8 +732,8 @@
       "published": true,
       "date": "2026-07-24",
       "order": 1,
-      "title": "",
-      "caption": "",
+      "title": "A Thalapathy movie date",
+      "caption": "Everyone wished to see atleast 1 thalapathy movie together as a couple in theatre. Many may can't but we did it. We watched together.",
       "photos": [
         {
           "id": "2026-07/24th-july",
@@ -743,8 +753,8 @@
       "published": true,
       "date": "2026-08-08",
       "order": 1,
-      "title": "",
-      "caption": "",
+      "title": "A juice date",
+      "caption": "We drank juice in a new shop.",
       "photos": [
         {
           "id": "2026-08/8th-august",
@@ -764,8 +774,8 @@
       "published": true,
       "date": "2026-08-14",
       "order": 2,
-      "title": "",
-      "caption": "",
+      "title": "A surprise visit",
+      "caption": "She didn't know i was coming to see her in the interval. She was so happy and existed to see me. Yess. we looked cute togehter ofcourse.",
       "photos": [
         {
           "id": "2026-08/14th-august",
@@ -785,8 +795,8 @@
       "published": true,
       "date": "2026-08-15",
       "order": 3,
-      "title": "",
-      "caption": "",
+      "title": "same movie 2nd count",
+      "caption": "We go on a movie date 'DC' She looked so cute in that yellow dress.",
       "photos": [
         {
           "id": "2026-08/15th-august",
@@ -806,8 +816,8 @@
       "published": true,
       "date": "2026-08-16",
       "order": 4,
-      "title": "",
-      "caption": "",
+      "title": "A laban date",
+      "caption": "Our first time experience in laban as together. It is a little hurry burry but I cherished it.",
       "photos": [
         {
           "id": "2026-08/16th-august",
@@ -827,8 +837,8 @@
       "published": true,
       "date": "2026-08-21",
       "order": 5,
-      "title": "",
-      "caption": "",
+      "title": "A life moment",
+      "caption": "It's my first time in life. We kissed. We got melt in Eachother lips.",
       "photos": [
         {
           "id": "2026-08/21st-august",
@@ -848,7 +858,7 @@
       "published": true,
       "date": "2026-08-25",
       "order": 6,
-      "title": "",
+      "title": "A temple Date",
       "caption": "",
       "photos": [
         {
@@ -869,8 +879,8 @@
       "published": true,
       "date": "2026-08-27",
       "order": 7,
-      "title": "",
-      "caption": "",
+      "title": "A lovely photoshoot",
+      "caption": "After fight I always wear her favourite outfit to impress her.",
       "photos": [
         {
           "id": "2026-08/27th-august",
@@ -890,8 +900,8 @@
       "published": true,
       "date": "2026-08-29",
       "order": 8,
-      "title": "",
-      "caption": "",
+      "title": "A scary dream.",
+      "caption": "She got a dream and get scared of losing me. She kissed me in a sarbarth shop.",
       "photos": [
         {
           "id": "2026-08/29th-august",
@@ -911,7 +921,7 @@
       "published": true,
       "date": "2026-08-31",
       "order": 9,
-      "title": "",
+      "title": "Same expression!!😙",
       "caption": "",
       "photos": [
         {
@@ -932,8 +942,8 @@
       "published": true,
       "date": "2026-09-02",
       "order": 1,
-      "title": "",
-      "caption": "",
+      "title": "A chaotic day",
+      "caption": "Although we had a lot of confusion that day. We ended as a happy ending.",
       "photos": [
         {
           "id": "2026-09/2nd-september",
@@ -953,8 +963,8 @@
       "published": true,
       "date": "2026-09-05",
       "order": 2,
-      "title": "",
-      "caption": "",
+      "title": "More than a movie date",
+      "caption": "A day when I lost myself inn you. A day when I got physical with you. A day I wanted to forgot the outside world and live in your heat.",
       "photos": [
         {
           "id": "2026-09/5th-september",
@@ -974,8 +984,8 @@
       "published": true,
       "date": "2026-09-08",
       "order": 3,
-      "title": "",
-      "caption": "",
+      "title": "A playful beach date",
+      "caption": "We played a lot in that beach. That was so joyfull that made me a child. We played in the waves and got eye contacts.",
       "photos": [
         {
           "id": "2026-09/8th-september",
@@ -995,7 +1005,7 @@
       "published": true,
       "date": "2026-09-10",
       "order": 4,
-      "title": "",
+      "title": "A day in PU",
       "caption": "",
       "photos": [
         {
@@ -1016,8 +1026,8 @@
       "published": true,
       "date": "2026-09-11",
       "order": 5,
-      "title": "",
-      "caption": "",
+      "title": "Onam Celebration",
+      "caption": "This one have a mixed feelings for me. But We look cute la?",
       "photos": [
         {
           "id": "2026-09/img-20260911-wa0016",
@@ -1037,8 +1047,8 @@
       "published": true,
       "date": "2026-09-14",
       "order": 6,
-      "title": "",
-      "caption": "",
+      "title": "A waffle date",
+      "caption": "Yeahh We had a waffle together and a pan cake and sorry I hurted you while riding",
       "photos": [
         {
           "id": "2026-09/14th-september",
@@ -1058,8 +1068,8 @@
       "published": true,
       "date": "2026-10-03",
       "order": 1,
-      "title": "",
-      "caption": "",
+      "title": "A fresh morning after a clash.",
+      "caption": "We had a clash in the night and go for a tea time in morning. both sleepy faces.",
       "photos": [
         {
           "id": "2026-10/3rd-october",
@@ -1079,8 +1089,8 @@
       "published": true,
       "date": "2026-10-08",
       "order": 2,
-      "title": "",
-      "caption": "",
+      "title": "Freshers day",
+      "caption": "She had her fresher day and we had our date.",
       "photos": [
         {
           "id": "2026-10/8th-october",
@@ -1100,7 +1110,7 @@
       "published": true,
       "date": "2026-10-10",
       "order": 3,
-      "title": "",
+      "title": "A new outfit of her",
       "caption": "",
       "photos": [
         {
@@ -1121,8 +1131,8 @@
       "published": true,
       "date": "2026-10-13",
       "order": 4,
-      "title": "",
-      "caption": "",
+      "title": "One of our bucket list",
+      "caption": "We planned to go food street as together. That day it happened. Thankuu",
       "photos": [
         {
           "id": "2026-10/13th-october",
@@ -1142,8 +1152,8 @@
       "published": true,
       "date": "2026-10-16",
       "order": 5,
-      "title": "",
-      "caption": "",
+      "title": "Her first visit to PTU",
+      "caption": "It's her first time. But First time to spend with me as a couple. We roamed and she didn't like that colleg and we goot clashed but yeahh we ended up issing each other in her house.",
       "photos": [
         {
           "id": "2026-10/16th-october",
@@ -1163,8 +1173,8 @@
       "published": true,
       "date": "2026-10-27",
       "order": 6,
-      "title": "",
-      "caption": "",
+      "title": "A day in auroville",
+      "caption": "We explored new place together and this one feels so good like we found something new by ourself, A came place",
       "photos": [
         {
           "id": "2026-10/27th-october",
@@ -1184,8 +1194,8 @@
       "published": true,
       "date": "2026-10-28",
       "order": 7,
-      "title": "",
-      "caption": "",
+      "title": "2nd Time in aurovillle",
+      "caption": "A Photoshoot by my photograhper.",
       "photos": [
         {
           "id": "2026-10/img-20261028-wa0052",
@@ -1205,8 +1215,8 @@
       "published": true,
       "date": "2026-10-31",
       "order": 8,
-      "title": "",
-      "caption": "",
+      "title": "A meeting in Adithi",
+      "caption": "We attended a meeting in adithi hotel",
       "photos": [
         {
           "id": "2026-10/31st-october",
@@ -1226,8 +1236,8 @@
       "published": true,
       "date": "2026-11-06",
       "order": 1,
-      "title": "",
-      "caption": "",
+      "title": "A diwali shopping",
+      "caption": "We planned for this soft serve nation date. but We did this time.",
       "photos": [
         {
           "id": "2026-11/6th-november",
@@ -1247,8 +1257,8 @@
       "published": true,
       "date": "2026-11-12",
       "order": 2,
-      "title": "",
-      "caption": "",
+      "title": "A date with a heavy heart",
+      "caption": "Althought you are mad on me. Making sure that i'm not hungry. That a care from you!!.",
       "photos": [
         {
           "id": "2026-11/12th-november",
@@ -1268,8 +1278,8 @@
       "published": true,
       "date": "2026-11-16",
       "order": 3,
-      "title": "",
-      "caption": "",
+      "title": "After fight",
+      "caption": "After fight, We together went to a marriage. We go as a couple.",
       "photos": [
         {
           "id": "2026-11/16th-november-2",
@@ -1310,8 +1320,8 @@
       "published": true,
       "date": "2026-11-19",
       "order": 5,
-      "title": "",
-      "caption": "",
+      "title": "A lovely day",
+      "caption": "You wished and gave a nice sunflower for men's day",
       "photos": [
         {
           "id": "2026-11/19th-november",
@@ -1331,8 +1341,8 @@
       "published": true,
       "date": "2026-11-23",
       "order": 6,
-      "title": "",
-      "caption": "",
+      "title": "A study session",
+      "caption": "We studied together in PU",
       "photos": [
         {
           "id": "2026-11/23rd-november",
@@ -1352,7 +1362,7 @@
       "published": true,
       "date": "2026-11-27",
       "order": 7,
-      "title": "",
+      "title": "A melting HUG",
       "caption": "",
       "photos": [
         {
@@ -1373,7 +1383,7 @@
       "published": true,
       "date": "2026-11-30",
       "order": 8,
-      "title": "",
+      "title": "A pani poori date",
       "caption": "",
       "photos": [
         {
@@ -1394,8 +1404,8 @@
       "published": true,
       "date": "2026-12-02",
       "order": 1,
-      "title": "",
-      "caption": "",
+      "title": "A lovely sleep",
+      "caption": "We slept in my shouder holding my arm so tight. That was so romantic.",
       "photos": [
         {
           "id": "2026-12/2nd-december",
@@ -1409,49 +1419,8 @@
         }
       ],
       "body": ""
-    },
-    {
-      "id": "whatsapp-image-2026-12-04-at-9-03-20-pm-2",
-      "published": true,
-      "date": "2026-12-04",
-      "order": 2,
-      "title": "",
-      "caption": "",
-      "photos": [
-        {
-          "id": "2026-12/whatsapp-image-2026-12-04-at-9-03-20-pm-2",
-          "alt": "Photograph taken on 2026-12-04",
-          "focus": {
-            "x": 50,
-            "y": 40
-          },
-          "lens": false,
-          "layoutHint": "auto"
-        }
-      ],
-      "body": ""
-    },
-    {
-      "id": "whatsapp-image-2026-12-04-at-9-03-27-pm-1",
-      "published": true,
-      "date": "2026-12-04",
-      "order": 3,
-      "title": "",
-      "caption": "",
-      "photos": [
-        {
-          "id": "2026-12/whatsapp-image-2026-12-04-at-9-03-27-pm-1",
-          "alt": "Photograph taken on 2026-12-04",
-          "focus": {
-            "x": 50,
-            "y": 40
-          },
-          "lens": false,
-          "layoutHint": "auto"
-        }
-      ],
-      "body": ""
     }
+   
   ],
   "songs": [
     {
@@ -1467,6 +1436,20 @@
       "artist": "A.R. Rahman",
       "spotifyType": "track",
       "spotifyTrackId": "76UZxtnQZvglMQQbGFYmWx"
+    },
+    {
+      "id": "malliga-mothu",
+      "title": "Malliga Mothu",
+      "artist": "Arunmozhi",
+      "spotifyType": "track",
+      "spotifyTrackId": "61XOLXeexxMfXmBIMv9gYe"
+    },
+    {
+      "id": "pesa-koodathu",
+      "title": "Pesa Koodathu",
+      "artist": "Illayaraja",
+      "spotifyType": "track",
+      "spotifyTrackId": "0ejqHzAtWFY4QPLFAygPDn"
     }
   ]
 }
